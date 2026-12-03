@@ -280,6 +280,8 @@ profile_codec=()
 selected_codec=("${vcodec}")
 if [[ "${selected_codec}" == "libx264" ]] ; then
   profile_codec=(-profile:v high)
+elif [[ "${selected_codec}" == "libopenh264" ]] ; then
+  profile_codec=(-profile:v high)
 elif [[ "${selected_codec}" == "libx265" ]] ; then
   profile_codec=(-profile:v main)
 elif [[ "${selected_codec}" == "libaom-av1" ]] ; then
