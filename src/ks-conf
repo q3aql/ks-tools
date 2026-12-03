@@ -566,7 +566,7 @@ edit_video_config() {
       # Set video codec
       if [[ "$v_ext" == "mp4" ]] ; then
        print ""
-       print -P "* %URecommended%u: mpeg4 / libxvid / libx264 / libx265 / libaom-av1"
+       print -P "* %URecommended%u: libx264 / libx265 / libopenh264 / mpeg4 / libxvid"
       fi
       if [[ "$v_ext" == "avi" ]] ; then
        print ""
