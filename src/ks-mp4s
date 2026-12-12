@@ -528,7 +528,7 @@ else
   audio_5_7_1_2=$("${p_ffmpeg[@]}" "${1}" 2>&1 | grep Stream | tr -s " " | grep "Audio:" | grep "${audio_track}" | grep -i "7.1")
   audio_5_7_1=("${audio_5_7_1}${audio_5_7_1_2}")
   if [[ -z "${audio_5_7_1}" ]] ; then
-    stereo_params=(-ac 2 -af aresample=async=1,acompressor=threshold=0.1:ratio=3:attack=10:release=250,alimiter=limit=0.95)
+    stereo_params=(-ac 2 -af aresample=async=1,acompressor=threshold=0.1:ratio=4:attack=10:release=250,alimiter=limit=0.95)
   else
     stereo_params=(-ac 2 -clev 3dB -slev -6dB -af aresample=async=1,acompressor=threshold=0.1:ratio=4:attack=10:release=250,alimiter=limit=0.95)
   fi
